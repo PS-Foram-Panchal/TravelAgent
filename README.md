@@ -1,3 +1,6 @@
+# TravelAgent
+It is an agent that create a travel plan.
+
 # Travel Planner Agent
 
 A simple Python travel planner agent that uses MCP tool calls and an LLM to build weekend itineraries for cities.
