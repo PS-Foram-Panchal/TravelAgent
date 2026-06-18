@@ -44,7 +44,7 @@ pip install mcp requests ollama
 3. Pull the required Ollama model if not already installed:
 
 ```powershell
-ollama pull qwen3:0.6b
+ollama pull mistral:7b
 ```
 
 ## Running the Agent
@@ -85,7 +85,7 @@ To exit, type `exit` or `quit`.
 
 ## Notes
 
-- The current LLM client uses the `qwen3:0.6b` Ollama model.
+- The current LLM client uses the `mistral:7b` Ollama model.
 - Tool outputs are appended to the conversation history so the model can build a final plan.
 - If the model returns invalid JSON, the client attempts to repair it automatically.
 
